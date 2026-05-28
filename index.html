@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaheim Fullwood Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Jaheim Fullwood</h2>
+        <nav>
+            <a href="#about">About</a> | 
+            <a href="#projects">Projects</a> | 
+            <a href="#skills">Skills</a> | 
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a freelance front-end developer and graphic designer specializing in building responsive interfaces, branding, and custom web solutions for local businesses.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>GreenGrocer E-Commerce</h3>
+                <p>A mock online grocery storefront built to demonstrate user interface layouts, shopping cart mechanics, and localized delivery filtering.</p>
+            </div>
+            <div class="project">
+                <h3>Apex Fitness App Mockup</h3>
+                <p>A mobile-first user experience design conceptualized for tracking workout metrics, daily caloric targets, and gym class schedules.</p>
+            </div>
+            <div class="project">
+                <h3>City Bakery Branding</h3>
+                <p>A full digital creative asset overhaul for a local business, including custom vector logo designs, typography guides, and promotional landing templates.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Front-End Web Development</li>
+                <li>UI/UX Wireframing & Prototyping</li>
+                <li>Vector Graphics & Logo Design</li>
+                <li>Search Engine Optimization</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label>Name:</label><br>
+                <input type="text" id="name" required><br><br>
+                
+                <label>Email:</label><br>
+                <input type="email" id="email" required><br><br>
+                
+                <label>Message:</label><br>
+                <textarea id="message" rows="4" required></textarea><br><br>
+                
+                <button type="submit">Submit Message</button>
+                <p id="feedback"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jaheim Fullwood</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
